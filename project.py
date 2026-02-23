@@ -2,7 +2,7 @@ from fastapi import FastAPI, Form, Request, Response, HTTPException
 from fastapi.responses import RedirectResponse
 from pydantic import BaseModel
 import uuid
-from fastapi.responses import RedirectResponse, HTMLResponse # Add HTMLResponse here
+from fastapi.responses import RedirectResponse, HTMLResponse 
 
 app = FastAPI()
 
